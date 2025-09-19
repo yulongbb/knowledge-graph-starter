@@ -1,0 +1,91 @@
+<!-- <nb-layout>
+  <nb-layout-header fixed>
+    <span class="h1 text-basic">Company Name</span>
+    <nb-select [(selected)]="currentTheme" (selectedChange)="changeTheme($event)">
+      <nb-option *ngFor="let theme of themes" [value]="theme">{{ theme }}</nb-option>
+    </nb-select>
+    <span style="margin-left:2rem;" class="caption-2 text-hint">
+      当前断点: {{ currentBreakpoint }}
+    </span>
+    <ng-container *ngIf="isMobile; else desktopNav">
+      <button nbButton status="primary" shape="round" style="float:right;margin-right:1rem;" (click)="sidebar?.toggle()">
+        <nb-icon icon="menu-outline"></nb-icon>
+      </button>
+    </ng-container>
+    <ng-template #desktopNav>
+      <nb-actions class="nav-bar" size="medium" style="margin-left:2rem;">
+        <nb-action icon="home-outline" pack="eva" [link]="'#'">首页</nb-action>
+        <nb-action icon="layers-outline" pack="eva" [link]="'#'">知识图谱</nb-action>
+        <nb-action icon="info-outline" pack="eva" [link]="'#'">关于我们</nb-action>
+      </nb-actions>
+    </ng-template>
+  </nb-layout-header>
+  <nb-sidebar #sidebar *ngIf="isMobile" tag="menu" state="collapsed" fixed>
+    <nb-menu [items]="[
+      { title: '首页', icon: 'home-outline', link: '#' },
+      { title: '知识图谱', icon: 'layers-outline', link: '#' },
+      { title: '关于我们', icon: 'info-outline', link: '#' }
+    ]"></nb-menu>
+  </nb-sidebar>
+  <nb-layout-column>
+    <div class="paragraph">
+      <nb-card>
+        <nb-card-header class="h2 text-basic">主题主色效果</nb-card-header>
+        <nb-card-body>
+          <div *ngIf="isMobile; else desktopContent">
+            <button nbButton status="primary" block>主色按钮（移动端）</button>
+            <button nbButton status="success" block>Success 按钮（移动端）</button>
+            <button nbButton status="danger" block>Danger 按钮（移动端）</button>
+            <div class="paragraph" style="margin-top: 1rem;">
+              <span class="text-basic">主文本色效果（移动端）</span><br>
+              <span class="text-hint">提示文本色效果（移动端）</span><br>
+              <span class="text-disabled">禁用文本色效果（移动端）</span>
+            </div>
+            <div style="margin-top: 1rem;">
+              <nb-alert status="primary" accent="info" outline="primary">
+                移动端主色警告框
+              </nb-alert>
+            </div>
+          </div>
+          <ng-template #desktopContent>
+            <button nbButton status="primary">主色按钮（桌面端）</button>
+            <button nbButton status="success">Success 按钮（桌面端）</button>
+            <button nbButton status="danger">Danger 按钮（桌面端）</button>
+            <div class="paragraph" style="margin-top: 1rem;">
+              <span class="text-basic">主文本色效果（桌面端）</span><br>
+              <span class="text-hint">提示文本色效果（桌面端）</span><br>
+              <span class="text-disabled">禁用文本色效果（桌面端）</span>
+            </div>
+            <div style="margin-top: 1rem;">
+              <nb-alert status="primary" accent="info" outline="primary">
+                桌面端主色警告框
+              </nb-alert>
+            </div>
+          </ng-template>
+        </nb-card-body>
+      </nb-card>
+      <nb-alert status="primary" accent="info" outline="primary">
+        这是主色警告框，展示自定义主题主色。
+      </nb-alert>
+      <nb-alert status="danger" outline="danger">
+        Danger 警告框，展示 danger 色。
+      </nb-alert>
+      <nb-alert status="success" outline="success">
+        Success 警告框，展示 success 色。
+      </nb-alert>
+      <div class="paragraph" style="margin-top: 2rem;">
+        <input nbInput type="email" name="email" placeholder="Enter your work email" title="Work email address" />
+        <span class="caption-2 text-hint">Work email address</span>
+      </div>
+      <div style="margin-top: 2rem;">
+        <nb-icon icon="star" status="primary"></nb-icon>
+        <nb-icon icon="facebook" pack="social-networks" status="primary"></nb-icon>
+        <nb-icon icon="x" pack="social-networks" status="primary"></nb-icon>
+      </div>
+    </div>
+  </nb-layout-column>
+</nb-layout> -->
+
+
+
+<router-outlet></router-outlet>
